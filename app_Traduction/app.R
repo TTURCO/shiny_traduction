@@ -314,7 +314,7 @@ server <- function(input, output, session) {
           btn.innerHTML = 'Wait for sending confirmation...';
           btn.disabled = true;
           
-          var webhookUrl = 'https://script.google.com/macros/s/AKfycbzva6L8t19zNFrjfMV6BBDkiBs3gTiFfCRnKd4p9dA9D5IsmLnbI13Ovffjrp46joTN/exec';
+          var webhookUrl = 'https://script.google.com/macros/s/AKfycbwBhDe8CP5QI-qKPCVd531mAByY8blhcZg6WWr4-CRg-uOJdoXs8YTW9AptXe03Tvyz/exec';
           var payload = {
             filename: %s,
             csv: %s
